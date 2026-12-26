@@ -22,7 +22,7 @@ Zomato Bangalore Restaurants, Kaggle (Himanshu Poddar).
 
 51,717 listings, reduced to 12,499 restaurants.
 
-
+One row per restaurant (same name and address), keeping the listing with the most votes.
 
 ## Method
 
@@ -54,7 +54,8 @@ Python (cleaning), MySQL (analysis), Power BI (dashboard)
 
 ## How to run
 
-Create the database restaurant_db, then run load.py, clean.py,
-
-to_mysql.py and the .sql files.
-
+1. Download zomato.csv from Kaggle and put it in a data folder.
+2. Run: pip install -r requirements.txt
+3. Create the MySQL database restaurant_db.
+4. Run load.py, clean.py, then to_mysql.py.
+5. Run the .sql files in MySQL Workbench.
